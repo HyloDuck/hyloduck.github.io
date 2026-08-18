@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" class="is-pc">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>HyloDuck</title>
+    <script>
+      (function () {
+        function isPcView() {
+          return window.innerWidth >= 721;
+        }
+        var root = document.documentElement;
+        var pc = isPcView();
+        root.classList.add(pc ? "is-pc" : "is-mobile");
+        root.classList.remove(pc ? "is-mobile" : "is-pc");
+      })();
+    </script>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&family=Plus+Jakarta+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=pc8" />
+  </head>
+  <body>
+    <div id="Mobile">
+    <div class="stage" id="stage">
+      <div class="safe" id="safe">
+        <header class="menubar">
+          <span class="duck">
+            <img src="assets/duck.png" width="22" height="18" alt="" />
+          </span>
+          <span class="t hylo">Hylo</span>
+          <span class="t item files">Files</span>
+          <span class="t item edit">Edit</span>
+          <span class="t item view">View</span>
+          <img class="mb-wifi" src="assets/wifi.svg?v=5" width="15" height="15" alt="" />
+          <img class="mb-search" src="assets/search.svg" width="13" height="13" alt="" />
+        </header>
+
+        <div class="scene" id="scene">
+          <div
+            class="board"
+            id="board"
+            data-screen="opening"
+            data-node-id="17:16"
+            data-name="opening animation"
+          >
+            <img
+              class="layer"
+              src="assets/hello.png"
+              width="267"
+              height="57"
+              alt="hi, i'm Hylo"
+              style="left: 61px; top: 209px; width: 267px; height: 57px"
+            />
+
+            <button
+              class="hit screen-opening"
+              id="portfolio"
+              type="button"
+              aria-label="Portfolio folder"
+              style="left: 119px; top: 419px; width: 155px; height: 132px"
+            >
+              <img
+                src="assets/portfolio.png"
+                width="155"
+                height="132"
+                alt=""
+              />
+            </button>
+
+            <img
+              class="layer menu screen-opening"
+              id="menu"
+              src="assets/menu.png"
+              width="99"
+              height="137"
+              alt=""
+              hidden
+              style="left: 222px; top: 485px; width: 99px; height: 137px"
+            />
+
+            <div class="win screen-home" id="win">
+              <div class="win-shape">
+                <div class="win-chrome"></div>
+              </div>
+              <button
+                class="hit win-dot"
+                id="close"
+                type="button"
+                aria-label="Close window"
+                style="left: 20.34px; top: 10px; width: 7px; height: 7px"
+              >
+                <img src="assets/dot-red.svg" width="7" height="7" alt="" />
+              </button>
+              <img
+                class="layer win-dot"
+                src="assets/dot-yellow.svg"
+                width="7"
+                height="7"
+                alt=""
+                style="left: 31.34px; top: 10px; width: 7px; height: 7px"
+              />
+              <img
+                class="layer win-dot"
+                src="assets/dot-green.svg"
+                width="7"
+                height="7"
+                alt=""
+                style="left: 43.34px; top: 10px; width: 7px; height: 7px"
+              />
+              <div class="work-stack">
+                <div class="glow" id="glow" hidden></div>
+                <button
+                  class="hit"
+                  id="work"
+                  type="button"
+                  aria-label="Work folder"
+                >
+                  <img
+                    src="assets/work.png"
+                    width="64"
+                    height="60"
+                    alt=""
+                  />
+                </button>
+                <p class="work-lab">work</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <img
+          class="layer oc"
+          id="oc"
+          src="assets/oc.png"
+          width="163"
+          height="150"
+          alt=""
+        />
+        <p class="copy">©️HyloDuck</p>
+
+        <section class="sheet" id="sheet" hidden aria-label="Work">
+          <div class="sheet-bar">
+            <p>Work</p>
+            <button id="sheet-close" type="button" aria-label="Close Work">
+              <img src="assets/chevron.png" width="11" height="13" alt="" />
+            </button>
+          </div>
+          <div class="sheet-card"></div>
+        </section>
+      </div>
+    </div>
+    </div>
+
+    <div id="PC" data-node-id="2:3" data-name="PC" data-screen="home">
+      <header class="pc-menubar">
+        <span class="pc-duck">
+          <img src="assets/p/duck.png" width="22" height="18" alt="" />
+        </span>
+        <span class="pc-t pc-hylo">Hylo</span>
+        <span class="pc-t pc-item pc-files">Files</span>
+        <span class="pc-t pc-item pc-edit">Edit</span>
+        <span class="pc-t pc-item pc-view">View</span>
+        <img class="pc-mb-wifi" src="assets/p/wifi.svg?v=5" width="15" height="15" alt="" />
+        <img class="pc-mb-search" src="assets/p/search.svg" width="13" height="13" alt="" />
+      </header>
+      <div class="pc-safe" id="pc-safe">
+        <div class="pc-scene">
+          <div class="pc-board-wrap" id="pc-board-wrap">
+            <div class="pc-board" id="pc-board">
+            <div class="pc-win pc-win-in" id="pc-win">
+              <div class="pc-win-shape"></div>
+              <div class="pc-win-chrome"></div>
+              <button
+                class="pc-hit pc-win-dot"
+                id="pc-close"
+                type="button"
+                aria-label="Red"
+                style="left: 20.05px; top: 16px; width: 21px; height: 21px"
+              >
+                <img src="assets/p/dot-red.svg" width="21" height="21" alt="" />
+              </button>
+              <button
+                class="pc-hit pc-win-dot"
+                id="pc-dot-yellow"
+                type="button"
+                aria-label="Yellow"
+                style="left: 53.05px; top: 16px; width: 21px; height: 21px"
+              >
+                <img src="assets/p/dot-yellow.svg" width="21" height="21" alt="" />
+              </button>
+              <button
+                class="pc-hit pc-win-dot"
+                id="pc-dot-green"
+                type="button"
+                aria-label="Green"
+                style="left: 86.05px; top: 16px; width: 21px; height: 21px"
+              >
+                <img src="assets/p/dot-green.svg" width="21" height="21" alt="" />
+              </button>
+              <img
+                class="pc-layer pc-hello"
+                src="assets/p/hello.png"
+                width="417"
+                height="89"
+                alt="hi, i'm Hylo"
+              />
+              <div class="pc-work-stack">
+                <button
+                  class="pc-hit"
+                  id="pc-work"
+                  type="button"
+                  aria-label="Work folder"
+                >
+                  <img
+                    src="assets/p/work.png"
+                    width="94"
+                    height="90"
+                    alt=""
+                  />
+                </button>
+                <p class="pc-work-lab">work</p>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="pc-corner"
+          id="pc-corner"
+          data-node-id="60:10"
+          data-name="Group 1"
+        >
+          <img
+            src="assets/p/group-1.png"
+            width="341"
+            height="170"
+            alt=""
+          />
+        </div>
+        <p class="pc-copy">©️HyloDuck</p>
+      </div>
+    </div>
+    <script src="app.js?v=pc8"></script>
+  </body>
+</html>

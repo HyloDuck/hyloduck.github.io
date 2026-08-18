@@ -1,0 +1,9 @@
+﻿.cursor/
+Thumbs.db
+Desktop.ini
+.DS_Store
+_shots/
+_extract-urls.js
+_dump-lines.js
+_scan-pc.js
+_line*.txt
